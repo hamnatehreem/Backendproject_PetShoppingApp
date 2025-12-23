@@ -1,0 +1,6 @@
+@Pet_Shopping_App_HostAddress = http://localhost:5256
+
+GET {{Pet_Shopping_App_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
